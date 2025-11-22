@@ -1,0 +1,11 @@
+README.md - overview, quickstart, hardware notes & TODOs
+rtl/ - Verilog/SystemVerilog RTL sources and simulation testbench
+software/ - C++ host application, pcie_interface and CMake build
+python/ - automation, profiling and debug scripts
+verilator_fallback/ - simulation harness, Makefile & run scripts
+tools/ - demo orchestration scripts
+docs/ - architecture, hardware & simulation notes, test plan
+examples/ - sample payloads and logs
+tests/ - pytest unit and integration smoke tests
+ci/ - GitHub Actions skeleton
+docker/ - optional Dockerfile and instructions

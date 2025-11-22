@@ -1,0 +1,9 @@
+build/
+out/
+*.o
+*.a
+*.so
+__pycache__/
+venv/
+*.swp
+/mnt/

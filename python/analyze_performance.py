@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+import argparse, pandas as pd, matplotlib.pyplot as plt, os
+parser = argparse.ArgumentParser()
+parser.add_argument('--input', default='out/summary.csv')
+parser.add_argument('--out', default='out/plots/')
+args = parser.parse_args()
+os.makedirs(args.out, exist_ok=True)
+df = pd.read_csv(args.input)
+plt.figure()
+plt.plot(df['words'], df['throughput_MBps'])
+plt.xlabel('Words')
+plt.ylabel('Throughput MB/s')
+plt.savefig(os.path.join(args.out,'throughput.png'))
+plt.figure()
+plt.hist(df['time_s'], bins=10)
+plt.xlabel('Time (s)')
+plt.savefig(os.path.join(args.out,'latency_hist.png'))
+print('Plots written to', args.out)
